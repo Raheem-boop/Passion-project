@@ -1,0 +1,37 @@
+<svg width="320" height="320" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="badgeGlow" x1="39" y1="34" x2="220" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6E8"/>
+      <stop offset="1" stop-color="#F6F1E6"/>
+    </linearGradient>
+    <linearGradient id="pathRise" x1="130" y1="92" x2="130" y2="162" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B65F31"/>
+      <stop offset="1" stop-color="#0F7C68"/>
+    </linearGradient>
+    <filter id="shadow" x="8" y="10" width="244" height="244" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#162536" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="22" y="22" width="216" height="216" rx="56" fill="url(#badgeGlow)"/>
+    <rect x="22" y="22" width="216" height="216" rx="56" stroke="#D7CCBD" stroke-width="4"/>
+
+    <path d="M74 96C89 73 108 62 130 62C152 62 171 73 186 96" stroke="#162536" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M130 54L137 70L154 77L137 84L130 100L123 84L106 77L123 70L130 54Z" fill="#D9B15D" stroke="#162536" stroke-width="5" stroke-linejoin="round"/>
+
+    <path d="M130 103L145 117L130 131L115 117L130 103Z" fill="#B65F31"/>
+    <path d="M130 124L152 142L130 160L108 142L130 124Z" fill="#C57140"/>
+    <path d="M130 148L160 170L130 192L100 170L130 148Z" fill="url(#pathRise)"/>
+
+    <path d="M52 151C76 142 100 141 122 149V199C100 190 76 190 52 199V151Z" fill="#FFFDFC" stroke="#162536" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M208 151C184 142 160 141 138 149V199C160 190 184 190 208 199V151Z" fill="#FFFDFC" stroke="#162536" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M130 149V201" stroke="#162536" stroke-width="6" stroke-linecap="round"/>
+
+    <path d="M71 168C85 163 99 163 113 167" stroke="#CABAA3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M71 183C86 178 99 178 113 182" stroke="#CABAA3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M147 167C161 163 175 163 189 168" stroke="#CABAA3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M147 182C161 178 174 178 189 183" stroke="#CABAA3" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
